@@ -1,0 +1,237 @@
+{
+  "Records": [
+    {
+      "eventID": "aws-01",
+      "eventVersion": "1.11",
+      "eventTime": "2026-12-01T11:00:00Z",
+      "eventName": "CreateAccessKey",
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "recipientAccountId": "111122223333",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROAEXAMPLE:lab-session",
+        "accountId": "111122223333",
+        "arn": "arn:aws:sts::111122223333:assumed-role/LabRole/lab-session"
+      },
+      "sourceIPAddress": "192.0.2.20",
+      "userAgent": "synthetic-lab-client",
+      "requestParameters": {
+        "userName": "lab-target"
+      },
+      "responseElements": {
+        "accessKey": {
+          "userName": "lab-target"
+        }
+      }
+    },
+    {
+      "eventID": "aws-02",
+      "eventVersion": "1.11",
+      "eventTime": "2026-12-01T11:05:00Z",
+      "eventName": "AttachUserPolicy",
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "recipientAccountId": "111122223333",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROAEXAMPLE:lab-session",
+        "accountId": "111122223333",
+        "arn": "arn:aws:sts::111122223333:assumed-role/LabRole/lab-session"
+      },
+      "sourceIPAddress": "192.0.2.20",
+      "userAgent": "synthetic-lab-client",
+      "requestParameters": {
+        "userName": "lab-target",
+        "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+      }
+    },
+    {
+      "eventID": "aws-03",
+      "eventVersion": "1.11",
+      "eventTime": "2026-12-01T11:10:00Z",
+      "eventName": "StopLogging",
+      "eventSource": "cloudtrail.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "recipientAccountId": "111122223333",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROAEXAMPLE:lab-session",
+        "accountId": "111122223333",
+        "arn": "arn:aws:sts::111122223333:assumed-role/LabRole/lab-session"
+      },
+      "sourceIPAddress": "192.0.2.20",
+      "userAgent": "synthetic-lab-client",
+      "requestParameters": {
+        "name": "lab-trail"
+      }
+    },
+    {
+      "eventID": "login-1",
+      "eventVersion": "1.11",
+      "eventTime": "2026-12-01T11:01:00Z",
+      "eventName": "ConsoleLogin",
+      "eventSource": "signin.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "recipientAccountId": "111122223333",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AIDAEXAMPLE",
+        "accountId": "111122223333",
+        "arn": "arn:aws:sts::111122223333:assumed-role/LabRole/lab-session"
+      },
+      "sourceIPAddress": "192.0.2.20",
+      "userAgent": "synthetic-lab-client",
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      }
+    },
+    {
+      "eventID": "login-2",
+      "eventVersion": "1.11",
+      "eventTime": "2026-12-01T11:02:00Z",
+      "eventName": "ConsoleLogin",
+      "eventSource": "signin.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "recipientAccountId": "111122223333",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AIDAEXAMPLE",
+        "accountId": "111122223333",
+        "arn": "arn:aws:sts::111122223333:assumed-role/LabRole/lab-session"
+      },
+      "sourceIPAddress": "192.0.2.20",
+      "userAgent": "synthetic-lab-client",
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      }
+    },
+    {
+      "eventID": "login-3",
+      "eventVersion": "1.11",
+      "eventTime": "2026-12-01T11:03:00Z",
+      "eventName": "ConsoleLogin",
+      "eventSource": "signin.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "recipientAccountId": "111122223333",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AIDAEXAMPLE",
+        "accountId": "111122223333",
+        "arn": "arn:aws:sts::111122223333:assumed-role/LabRole/lab-session"
+      },
+      "sourceIPAddress": "192.0.2.20",
+      "userAgent": "synthetic-lab-client",
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      }
+    },
+    {
+      "eventID": "benign-01",
+      "eventVersion": "1.11",
+      "eventTime": "2026-12-01T11:12:00Z",
+      "eventName": "ListUsers",
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "recipientAccountId": "111122223333",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROAEXAMPLE:lab-session",
+        "accountId": "111122223333",
+        "arn": "arn:aws:sts::111122223333:assumed-role/LabRole/lab-session"
+      },
+      "sourceIPAddress": "192.0.2.20",
+      "userAgent": "synthetic-lab-client"
+    },
+    {
+      "eventID": "benign-02",
+      "eventVersion": "1.11",
+      "eventTime": "2026-12-01T11:13:00Z",
+      "eventName": "GetCallerIdentity",
+      "eventSource": "sts.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "recipientAccountId": "111122223333",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROAEXAMPLE:lab-session",
+        "accountId": "111122223333",
+        "arn": "arn:aws:sts::111122223333:assumed-role/LabRole/lab-session"
+      },
+      "sourceIPAddress": "192.0.2.20",
+      "userAgent": "synthetic-lab-client"
+    },
+    {
+      "eventID": "denied-01",
+      "eventVersion": "1.11",
+      "eventTime": "2026-12-01T11:14:00Z",
+      "eventName": "StopLogging",
+      "eventSource": "cloudtrail.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "recipientAccountId": "111122223333",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROAEXAMPLE:lab-session",
+        "accountId": "111122223333",
+        "arn": "arn:aws:sts::111122223333:assumed-role/LabRole/lab-session"
+      },
+      "sourceIPAddress": "192.0.2.20",
+      "userAgent": "synthetic-lab-client",
+      "errorCode": "AccessDenied",
+      "errorMessage": "Not authorized"
+    },
+    {
+      "eventID": "benign-03",
+      "eventVersion": "1.11",
+      "eventTime": "2026-12-01T11:15:00Z",
+      "eventName": "ConsoleLogin",
+      "eventSource": "signin.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "recipientAccountId": "111122223333",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "OTHER",
+        "accountId": "111122223333",
+        "arn": "arn:aws:sts::111122223333:assumed-role/LabRole/lab-session"
+      },
+      "sourceIPAddress": "192.0.2.20",
+      "userAgent": "synthetic-lab-client",
+      "responseElements": {
+        "ConsoleLogin": "Success"
+      }
+    },
+    {
+      "eventID": "benign-04",
+      "eventVersion": "1.11",
+      "eventTime": "2026-12-01T11:16:00Z",
+      "eventName": "DescribeTrails",
+      "eventSource": "cloudtrail.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "recipientAccountId": "111122223333",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROAEXAMPLE:lab-session",
+        "accountId": "111122223333",
+        "arn": "arn:aws:sts::111122223333:assumed-role/LabRole/lab-session"
+      },
+      "sourceIPAddress": "192.0.2.20",
+      "userAgent": "synthetic-lab-client"
+    },
+    {
+      "eventID": "benign-05",
+      "eventVersion": "1.11",
+      "eventTime": "2026-12-01T11:17:00Z",
+      "eventName": "GetUser",
+      "eventSource": "iam.amazonaws.com",
+      "awsRegion": "us-east-1",
+      "recipientAccountId": "111122223333",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "principalId": "AROAEXAMPLE:lab-session",
+        "accountId": "111122223333",
+        "arn": "arn:aws:sts::111122223333:assumed-role/LabRole/lab-session"
+      },
+      "sourceIPAddress": "192.0.2.20",
+      "userAgent": "synthetic-lab-client"
+    }
+  ]
+}
